@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stunning Website</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background-color: #f3f4f6;
+        color: #333;
+      }
+      /* Navbar Styles */
+      .navbar {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 50px;
+        z-index: 1000;
+        backdrop-filter: blur(10px);
+      }
+
+      .logo {
+        font-size: 28px;
+        color: #fff;
+        font-weight: bold;
+        letter-spacing: 1px;
+      }
+
+      .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+      }
+
+      .nav-links li a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 18px;
+        transition: color 0.3s ease;
+      }
+
+      .nav-links li a:hover {
+        color: #f8b400;
+      }
+
+      /* Push page down so content is not hidden behind navbar */
+      body {
+        padding-top: 80px;
+      }
+
+      header {
+        height: 100vh;
+        background: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb")
+          center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+      }
+
+      header h1 {
+        font-size: 4rem;
+        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+      }
+
+      section {
+        padding: 60px 20px;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+      }
+
+      .gallery img {
+        width: 100%;
+        border-radius: 10px;
+        transition: transform 0.3s ease;
+      }
+
+      .gallery img:hover {
+        transform: scale(1.05);
+      }
+
+      /* Testimonial Section */
+      .testimonials {
+        background: #f0f0f0;
+        padding: 80px 40px;
+        text-align: center;
+      }
+
+      .testimonials h2 {
+        font-size: 36px;
+        color: #222;
+        margin-bottom: 50px;
+      }
+
+      .testimonial-cards {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        justify-content: center;
+      }
+
+      .testimonial-card {
+        background: #fff;
+        padding: 30px 20px;
+        border-radius: 12px;
+        max-width: 300px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+
+      .testimonial-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .testimonial-card img {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 20px;
+        border: 3px solid #eee;
+      }
+
+      .testimonial-card p {
+        font-size: 16px;
+        color: #444;
+        margin-bottom: 15px;
+        font-style: italic;
+      }
+
+      .testimonial-card h4 {
+        font-size: 18px;
+        color: #222;
+        font-weight: bold;
+      }
+      .contact {
+        padding: 80px 40px;
+        background: #f9f9f9;
+        text-align: center;
+      }
+
+      .contact h2 {
+        font-size: 36px;
+        color: #222;
+        margin-bottom: 10px;
+      }
+
+      .contact p {
+        font-size: 18px;
+        color: #555;
+        margin-bottom: 40px;
+      }
+
+      .contact-form {
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .contact-form input,
+      .contact-form textarea {
+        padding: 15px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+        width: 100%;
+      }
+
+      .contact-form button {
+        padding: 15px;
+        background-color: #0077cc;
+        color: white;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+
+      .contact-form button:hover {
+        background-color: #005fa3;
+      }
+
+      footer {
+        background: #222;
+        color: #fff;
+        text-align: center;
+        padding: 20px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">MySite</div>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <h1>Welcome to a Stunning Web Experience</h1>
+    </header>
+
+    <section>
+      <h2 style="text-align: center; margin-bottom: 40px">Photo Gallery</h2>
+      <div class="gallery">
+        <img
+          src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+          alt="Beach"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+          alt="Mountains"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308"
+          alt="Forest"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1491553895911-0055eca6402d"
+          alt="Sky"
+        />
+      </div>
+    </section>
+    <section class="testimonials">
+      <h2>What People Say</h2>
+      <div class="testimonial-cards">
+        <div class="testimonial-card">
+          <img
+            src="https://randomuser.me/api/portraits/women/44.jpg"
+            alt="Sarah"
+          />
+          <p>"This site is absolutely stunning! Great experience."</p>
+          <h4>Sarah Johnson</h4>
+        </div>
+        <div class="testimonial-card">
+          <img
+            src="https://randomuser.me/api/portraits/men/32.jpg"
+            alt="Michael"
+          />
+          <p>
+            "I love the design and how smooth everything feels. Beautiful work!"
+          </p>
+          <h4>Michael Smith</h4>
+        </div>
+        <div class="testimonial-card">
+          <img
+            src="https://randomuser.me/api/portraits/women/65.jpg"
+            alt="Layla"
+          />
+          <p>
+            "Professional, clean, and visually impressive. Highly recommend!"
+          </p>
+          <h4>Layla Gomez</h4>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <h2>Get in Touch</h2>
+      <p>
+        We'd love to hear from you! Fill out the form below and we'll get back
+        to you soon.
+      </p>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="6" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Stunning Website. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

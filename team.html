@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="team.css" />
+    <title>cerds</title>
+  </head>
+  <body style="margin-top: 100px;">
+    <img src="person1.jpg" alt="" style="width: 520px;margin: auto;"/>
+    <div class="terms">
+      <h3>Terms and conditions.</h3>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias quas
+        aliquam facilis, ea, nemo provident quidem temporibus nesciunt
+        quibusdam, debitis fugit ipsam rem quae magni dignissimos rerum
+        similique doloremque id! Lorem ipsum dolor sit amet consectetur
+        adipisicing elit. Quia distinctio asperiores consequatur quos inventore?
+        Quam, ipsam, impedit odio vitae voluptatibus facere accusamus,
+        consequatur ratione velit exercitationem nostrum ipsum itaque provident.
+      </p>
+      <button id="accept-btn">Accept</button>
+    </div>
+
+    <!-- <div class="signin">
+      <h2>Signup to our site</h2>
+      <input type="text" placeholder="username" />
+      <input type="password" placeholder="password" />
+      <p class="err-msg">wrong username or password</p>
+      <button id="signin-btn">Sign in</button>
+    </div> -->
+  </body>
+  <script>
+    document.getElementById("accept-btn").addEventListener("click", () => {
+      document.getElementsByClassName("terms")[0].style.display = "none";
+    });
+    document.getElementById("signin-btn").addEventListener("click", () => {
+      document.getElementsByClassName("err-msg")[0].style.visibility =
+        "visible";
+    });
+  </script>
+</html>
